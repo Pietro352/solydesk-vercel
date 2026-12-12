@@ -1,4 +1,4 @@
-# click.io
+# solydesk
 
 🌐 **Hub di servizi utili e gratuiti.**  
 *Tutti i nostri servizi, in un unico posto.*
@@ -6,7 +6,7 @@
 ---
 
 ## 📖 Informazioni
-**click.io** è una piattaforma che raccoglie una serie di strumenti web progettati per semplificare la tua vita digitale. La nostra missione è offrire strumenti di alta qualità accessibili a tutti: **i nostri servizi sono completamente gratuiti e senza pubblicità**.
+**solydesk** è una piattaforma che raccoglie una serie di strumenti web progettati per semplificare la tua vita digitale. La nostra missione è offrire strumenti di alta qualità accessibili a tutti: **i nostri servizi sono completamente gratuiti e senza pubblicità**.
 
 ---
 
